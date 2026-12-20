@@ -1,0 +1,94 @@
+{
+  "_comment": "Demo case reconstructed from the brief. Numbers marked ASSUMED in README should be replaced with the original case data if available.",
+  "festival_attendees": 5000,
+  "total_volunteers": 50,
+  "budget": 260000,
+  "venues": [
+    {"id": "V1", "name": "Main Stage", "capacity": 1200, "cost": 40000},
+    {"id": "V2", "name": "Auditorium", "capacity": 600, "cost": 25000},
+    {"id": "V3", "name": "Hall A", "capacity": 400, "cost": 18000},
+    {"id": "V4", "name": "Hall B", "capacity": 300, "cost": 15000},
+    {"id": "V5", "name": "Workshop 220", "capacity": 220, "cost": 12000},
+    {"id": "V6", "name": "Workshop 200", "capacity": 200, "cost": 9000},
+    {"id": "V7", "name": "Seminar Room", "capacity": 150, "cost": 7000},
+    {"id": "V8", "name": "Lab", "capacity": 100, "cost": 6000},
+    {"id": "V9", "name": "Tent", "capacity": 500, "cost": 20000},
+    {"id": "V10", "name": "Green Room", "capacity": 80, "cost": 5000}
+  ],
+  "speakers": [
+    {"id": "S1", "name": "Opening keynote"},
+    {"id": "S2", "name": "Panel chair"},
+    {"id": "S3", "name": "Workshop lead"},
+    {"id": "S4", "name": "Binary stars speaker"},
+    {"id": "S5", "name": "Lab instructor"},
+    {"id": "S6", "name": "BLS speaker"},
+    {"id": "S7", "name": "Clinic lead"},
+    {"id": "S8", "name": "Challenge lead"},
+    {"id": "S9", "name": "Closing keynote"},
+    {"id": "S10", "name": "Backup speaker"}
+  ],
+  "volunteers": [
+    {"id": "VOL001", "skills": ["data"]},
+    {"id": "VOL002", "skills": ["data"]},
+    {"id": "VOL003", "skills": ["python"]},
+    {"id": "VOL004", "skills": ["python"]},
+    {"id": "VOL005", "skills": ["data", "python"]}
+  ],
+  "events": [
+    {
+      "id": "E1", "name": "Opening Keynote", "priority": 1,
+      "attendees": 900, "slot": "09:00-10:30", "min_staff": 8,
+      "speaker_id": "S1", "completed": true, "fixed_venue_id": "V1"
+    },
+    {
+      "id": "E2", "name": "Exoplanet Panel", "priority": 2,
+      "attendees": 400, "slot": "09:00-10:30", "min_staff": 5,
+      "speaker_id": "S2", "completed": true, "fixed_venue_id": "V2"
+    },
+    {
+      "id": "E3", "name": "Transit Workshop (200)", "priority": 1,
+      "attendees": 200, "slot": "11:00-12:30", "min_staff": 4,
+      "speaker_id": "S3", "required_skill": "data",
+      "preferred_venue_ids": ["V5"]
+    },
+    {
+      "id": "E4", "name": "Binary Stars Talk", "priority": 2,
+      "attendees": 280, "slot": "11:00-12:30", "min_staff": 3,
+      "speaker_id": "S4"
+    },
+    {
+      "id": "E5", "name": "Light Curve Lab", "priority": 3,
+      "attendees": 140, "slot": "11:00-12:30", "min_staff": 3,
+      "speaker_id": "S5", "required_skill": "python"
+    },
+    {
+      "id": "E6", "name": "BLS Deep Dive", "priority": 2,
+      "attendees": 180, "slot": "14:00-15:30", "min_staff": 3,
+      "speaker_id": "S6"
+    },
+    {
+      "id": "E7", "name": "False Positive Clinic", "priority": 3,
+      "attendees": 90, "slot": "14:00-15:30", "min_staff": 2,
+      "speaker_id": "S7", "preferred_venue_ids": ["V9"]
+    },
+    {
+      "id": "E8", "name": "Data Challenge", "priority": 2,
+      "attendees": 320, "slot": "14:00-15:30", "min_staff": 5,
+      "speaker_id": "S8", "preferred_venue_ids": ["V3"]
+    },
+    {
+      "id": "E9", "name": "Closing Keynote", "priority": 1,
+      "attendees": 700, "slot": "16:00-17:30", "min_staff": 8,
+      "speaker_id": "S9"
+    },
+    {
+      "id": "E10", "name": "Volunteer Debrief", "priority": 5,
+      "attendees": 60, "slot": "16:00-17:30", "min_staff": 2
+    }
+  ],
+  "updates": [
+    {"kind": "speaker_cancel", "speaker_id": "S4", "replacement_speaker_id": "S10"},
+    {"kind": "venue_withdraw", "venue_ids": ["V3", "V9"]},
+    {"kind": "budget_cut", "drop_pct": 30}
+  ]
+}

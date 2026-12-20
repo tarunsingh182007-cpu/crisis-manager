@@ -1,0 +1,233 @@
+{
+  "festival_attendees": 5000,
+  "volunteers_total": 50,
+  "budget": 182000,
+  "total_spend": 181000,
+  "remaining_funds": 1000,
+  "counts": {
+    "completed": 2,
+    "scheduled": 8,
+    "cancelled": 0,
+    "unassigned": 0
+  },
+  "assignments": {
+    "E1": {
+      "event_id": "E1",
+      "venue_id": "V1",
+      "slot": "09:00-10:30",
+      "staff": [
+        "VOL001",
+        "VOL002",
+        "VOL003",
+        "VOL004",
+        "VOL005",
+        "VOL006",
+        "VOL007",
+        "VOL008"
+      ],
+      "speaker_id": "S1",
+      "status": "completed",
+      "cost": 40000,
+      "reason": "completed event - locked, never revised"
+    },
+    "E2": {
+      "event_id": "E2",
+      "venue_id": "V2",
+      "slot": "09:00-10:30",
+      "staff": [
+        "VOL009",
+        "VOL010",
+        "VOL011",
+        "VOL012",
+        "VOL013"
+      ],
+      "speaker_id": "S2",
+      "status": "completed",
+      "cost": 25000,
+      "reason": "completed event - locked, never revised"
+    },
+    "E3": {
+      "event_id": "E3",
+      "venue_id": "V6",
+      "slot": "11:00-12:30",
+      "staff": [
+        "VOL001",
+        "VOL002",
+        "VOL005",
+        "VOL003"
+      ],
+      "speaker_id": "S3",
+      "status": "scheduled",
+      "cost": 9000,
+      "reason": "budget cut: moved V5 -> V6 (saves 3000)"
+    },
+    "E9": {
+      "event_id": "E9",
+      "venue_id": "V1",
+      "slot": "16:00-17:30",
+      "staff": [
+        "VOL001",
+        "VOL002",
+        "VOL003",
+        "VOL004",
+        "VOL005",
+        "VOL006",
+        "VOL007",
+        "VOL008"
+      ],
+      "speaker_id": "S9",
+      "status": "scheduled",
+      "cost": 40000,
+      "reason": "assigned to Main Stage (cap 1200)"
+    },
+    "E4": {
+      "event_id": "E4",
+      "venue_id": "V4",
+      "slot": "11:00-12:30",
+      "staff": [
+        "VOL004",
+        "VOL006",
+        "VOL007"
+      ],
+      "speaker_id": "S10",
+      "status": "scheduled",
+      "cost": 15000,
+      "reason": "speaker S4 cancelled; replaced by S10"
+    },
+    "E8": {
+      "event_id": "E8",
+      "venue_id": "V2",
+      "slot": "14:00-15:30",
+      "staff": [
+        "VOL001",
+        "VOL002",
+        "VOL003",
+        "VOL004",
+        "VOL005"
+      ],
+      "speaker_id": "S8",
+      "status": "scheduled",
+      "cost": 25000,
+      "reason": "assigned to Auditorium (cap 600)"
+    },
+    "E6": {
+      "event_id": "E6",
+      "venue_id": "V6",
+      "slot": "14:00-15:30",
+      "staff": [
+        "VOL006",
+        "VOL007",
+        "VOL008"
+      ],
+      "speaker_id": "S6",
+      "status": "scheduled",
+      "cost": 9000,
+      "reason": "assigned to Workshop 200 (cap 200)"
+    },
+    "E5": {
+      "event_id": "E5",
+      "venue_id": "V7",
+      "slot": "11:00-12:30",
+      "staff": [
+        "VOL008",
+        "VOL009",
+        "VOL010"
+      ],
+      "speaker_id": "S5",
+      "status": "scheduled",
+      "cost": 7000,
+      "reason": "assigned to Seminar Room (cap 150)"
+    },
+    "E7": {
+      "event_id": "E7",
+      "venue_id": "V8",
+      "slot": "14:00-15:30",
+      "staff": [
+        "VOL009",
+        "VOL010"
+      ],
+      "speaker_id": "S7",
+      "status": "scheduled",
+      "cost": 6000,
+      "reason": "assigned to Lab (cap 100)"
+    },
+    "E10": {
+      "event_id": "E10",
+      "venue_id": "V10",
+      "slot": "16:00-17:30",
+      "staff": [
+        "VOL009",
+        "VOL010"
+      ],
+      "speaker_id": null,
+      "status": "scheduled",
+      "cost": 5000,
+      "reason": "assigned to Green Room (cap 80)"
+    }
+  },
+  "change_log": [
+    {
+      "update": "speaker_cancel",
+      "action": "speaker_replaced",
+      "event_id": "E4",
+      "before": "S4",
+      "after": "S10",
+      "reason": "speaker S4 cancelled; replaced by S10"
+    },
+    {
+      "update": "venue_withdraw",
+      "action": "venue_reassigned",
+      "event_id": "E8",
+      "before": {
+        "venue": "V3",
+        "cost": 18000,
+        "status": "scheduled"
+      },
+      "after": {
+        "venue": "V2",
+        "cost": 25000,
+        "status": "scheduled"
+      },
+      "reason": "venue(s) V3, V9 withdrew; re-planned upcoming event"
+    },
+    {
+      "update": "venue_withdraw",
+      "action": "venue_reassigned",
+      "event_id": "E7",
+      "before": {
+        "venue": "V9",
+        "cost": 20000,
+        "status": "scheduled"
+      },
+      "after": {
+        "venue": "V8",
+        "cost": 6000,
+        "status": "scheduled"
+      },
+      "reason": "venue(s) V3, V9 withdrew; re-planned upcoming event"
+    },
+    {
+      "update": "budget_cut",
+      "action": "budget_revised",
+      "event_id": null,
+      "before": 260000,
+      "after": 182000,
+      "reason": "revised budget after 30% cut"
+    },
+    {
+      "update": "budget_cut",
+      "action": "venue_downgraded",
+      "event_id": "E3",
+      "before": {
+        "venue": "V5",
+        "cost": 12000
+      },
+      "after": {
+        "venue": "V6",
+        "cost": 9000
+      },
+      "reason": "budget cut: moved V5 -> V6 (saves 3000)"
+    }
+  ],
+  "validation_errors": []
+}
