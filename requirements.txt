@@ -1,0 +1,4 @@
+# Runtime dependencies: NONE.
+# The planner uses only the Python standard library (json, dataclasses, argparse,
+# unittest, pathlib). This file exists so deployment tools that expect a
+# requirements.txt can consume it without installing anything.

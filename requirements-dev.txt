@@ -1,0 +1,3 @@
+# Only needed to run the test suite locally / in CI.
+# Runtime deployment needs requirements.txt (which is intentionally empty of packages).
+pytest>=8.0

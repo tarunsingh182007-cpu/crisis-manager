@@ -5,6 +5,23 @@ disruptions. It builds a feasible starting plan from venue capacities,
 volunteer priorities, event priorities, budget and operating costs, then
 processes updates **in order** while keeping completed events fixed.
 
+## Deployment / installation
+
+No third-party runtime packages are needed. A `requirements.txt` is included
+(for deployment tools that expect one) but it installs nothing:
+
+```bash
+pip install -r requirements.txt
+python -m crisis_manager.cli --input data/demo_case.json --output reports/revised_plan.json
+```
+
+To run the tests locally, install the optional dev dependency:
+
+```bash
+pip install -r requirements-dev.txt
+pytest -q
+```
+
 ## What it guarantees
 
 - Venue capacity ≥ expected attendees.
